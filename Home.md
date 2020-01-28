@@ -1,6 +1,7 @@
 This wiki will be split into sections that will explain what will happen at certain times.
 
 ### Tips
+* Make sure Skip CutScenes is disabled, this could cause issue with accepting the next quest.
 * Before you restart the profile after crafting new gear make sure you redo gear sets in Lisbeth.
 * Check for inventory space including armory whenever possible.
 * Whenever you load a profile in Lisbeth check inventory space and also double check Lisbeth settings.
