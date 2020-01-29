@@ -47,6 +47,9 @@ The Start profile will check to see if any Aether Current is missing or Quest an
 ### 9. Gatherers to 63
 After gatherers hit level 63 the Start profile will call for the bot to stop to make level 63 gear. There is a profile already created that has all the level 63 gear that you can import into Lisbeth. Once crafted you can edit the start profile and set 'craft63 "1"' from 1 to 0. If you don't the profile will keep stopping at this point.
 
+### 9.1 Crafters to 65 nonP
+WIP if you aren't on a preferred realm.
+
 ### 10. Unlock Collecatbles
 Profile will unlock collecables and a few other things like Idylshire and melding.
 
@@ -62,6 +65,9 @@ The Start profile will call for the bot to stop and get level 70 gear. This time
 ### 14. Classes to 70
 * Crafter classes will get leveled to 70 via crafting the Ishgard Firmament collectables and auto turning them in using Kayla's Ishgard HandIn botbase.
 * Gatherer classes will get leveled to 70.
+
+### 14.1 Class Quests nonP
+WIP check if all class quests are up to level 70
 
 ### 15. Classes to 80
 WIP 
