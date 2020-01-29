@@ -13,6 +13,8 @@ This wiki will be split into sections that will explain what will happen at cert
 * **Bot is stopping whenever I run the Start profile.** This is because it requires your manual labor, there should be a log message on what its trying todo. If its saying you need to craft level 21 gear and your classes are all level 50+ just edit the Start profile settings and run the Start profile again.
 * **I have already unlocked the firmament but I can't craft the collectables** You will need to talk to Potkin in the Firmament as a crafter level 20 or higher.
 * **Why do you set to craft gear at 21/40/51/63/70?** To even things out I try to keep crafter and gathering at same level. At level 21 crafters get the ability Great Strides. Level 40 gathering set to help gather items alot quicker and to be able to HQ more frequent. Level 51 so that some of your gear is Heavensward items and also level 53 BTN & MIN tools to that HQ chance is higher. Level 63 gear so that its easier to craft class quest items up until level 70. Level 70 gear because the stats are good and will allow you to HQ the level 80 Dwarven gear.
+* **Why are there so many profiles, couldn't you put them in 1 file?** This file would be huge, it will also take ages to load for some people and if there is any errors having seperate files makes it easier to fix.
+* **How much gil will be required to level all crafters and gatherers?** I started leveling with 3.4mil gil. I have yet to drop down below 3mil. I have bought items from MB and bought some gear from a vendor but even then from doing a bit of collectables around level 60-70 and doing class quests the profile almost pays for itself.
 
 ### 1. Learning Crafters and Gathers
 You will go around and learn all the crafters and gatherers. There is a quest behaviour that will auto equip main hand tool after it has completed a quest and automatically create a gear set. After you have learnt the classes the profile will call for the bot to stop, you will need to add the gear sets into Lisbeth and configure Lisbeth so that you won't run into any issues.
@@ -61,4 +63,5 @@ The Start profile will call for the bot to stop and get level 70 gear. This time
 * Crafter classes will get leveled to 70 via crafting the Ishgard Firmament collectables and auto turning them in using Kayla's Ishgard HandIn botbase.
 * Gatherer classes will get leveled to 70.
 
-### 15. Gatherers to 70
+### 15. Classes to 80
+WIP 
