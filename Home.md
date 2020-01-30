@@ -2,8 +2,8 @@
 1. Download Doh80-DoL80 profile pack and move to an easy location such as RB "Folder/Profiles"
 2. Download Kayla's [Llama Library](https://github.com/nt153133/LlamaLibrary) and place it in **Botbases** folder
 3. Download [Exbuddy](https://github.com/Entrax643/ExBuddy) and place it in **Plugins** folder
-4. Purchase a key for Lisbeth and download and place it in **Botbases** folder
-5. There will be times you will need to edit the Start.xml profile, for now you can edit the part where it says **<!ENTITY pref "1">** if you are **not** on a preferred realm change the "1" to a "0".
+4. Purchase a key for [Lisbeth](https://www.siune.io/account) and download and place it in **Botbases** folder
+5. There will be times you will need to edit the Start.xml profile, for now you can edit the part where it says **ENTITY pref "1"** if you are **not** on a preferred realm change the "1" to a "0".
 5. You are now good and ready to run the Start.xml profile.
 
 ### Tips
