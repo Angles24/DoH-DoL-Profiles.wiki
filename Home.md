@@ -84,4 +84,7 @@ Check if all class quests are up to level 70
 Gatherer classes will get leveled to 70 and do quests.
 
 ### 17. Classes to 80
-WIP 
+Currently 70-80 Ishgard Collectables.
+
+
+I will add Facet quests at a later date when I get my current crafters to 80, however I will not be adding the Crystarium Deliveries as there is no what of tracking its progress.
