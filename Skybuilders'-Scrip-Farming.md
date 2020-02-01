@@ -1,9 +1,8 @@
 ## Setup
 1. Download Doh80-DoL80 profile pack and move to an easy location such as RB "Folder/Profiles"
 2. Download Kayla's [Llama Library](https://github.com/nt153133/LlamaLibrary) and place it in **Botbases** folder
-3. Download [Exbuddy](https://github.com/Entrax643/ExBuddy) and place it in **Plugins** folder
-4. Purchase a key for [Lisbeth](https://www.siune.io/account) and download and place it in **Botbases** folder
-5. Load a profile from the **Ishgard Scrip Farming** folder with Order Bot and farm those scrips.
+3. Purchase a key for [Lisbeth](https://www.siune.io/account) and download and place it in **Botbases** folder
+4. Load a profile from the **Skybuilders' Scrip Farming** folder with Order Bot and farm those scrips.
 
 ## How does the profile work?
 1. The profile will check check to see if you have lower than 9000 skybuilders' scrip and if you have any collectables iin your bag, if this is true then it will automatically go and turn them in.
