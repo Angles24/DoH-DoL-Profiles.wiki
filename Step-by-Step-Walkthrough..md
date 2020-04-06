@@ -52,3 +52,6 @@ If you have already learnt Stormblood Aether Currents it will skip loading it an
 The profile will Level MIN & BTN to Level 63 while doing the Level 50/53/55/58/60 quests. Once you have gatherers to 63 the profile for Unlock collectables and more will auto load.
 
 ### Unlock Collectables and More
+This profile will go around and learn Collectables, melding materia and more. Once done RB will stop and a message will appear on your screen or in the RB log window telling you to get level 63 gear for all classes. Once you have done that you will need to edit the Start Profile and change **<!ENTITY craft63 "1">** to **<!ENTITY craft51 "0">**, redo gearsets on Lisbeth and clean your inventory/armory. Once done if you do not have the road to 70 buff run the Start.xml and begin leveling crafters to 67 or if you do have the buff this is where you need to get class quest items.
+
+### Class Quest Items & Quests
