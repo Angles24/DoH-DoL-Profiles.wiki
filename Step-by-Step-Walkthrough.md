@@ -1,4 +1,3 @@
-## Step by Step Walkthrough
 ### Notes
 * After crafting the level 21/51/63/70 gearsets in lisbeth you can also gather all materials for related sections for crafting, you can find these files in "Lisbeth/Materials for Crafting", you can also find other helpful files in the Lisbeth folder like Gearsets and Class Quest Items.
 * Lisbeth fall back option for gathering is always the level 80 items so if you want to be a little bit more efficient either buy materials from Diadem off the Marketboard or full gather materials for the crafting section your up to.
