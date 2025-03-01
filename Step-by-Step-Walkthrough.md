@@ -1,5 +1,5 @@
 
-### FFXIV Crafting & Gathering Leveling Guide (Lisbeth & RB Setup)
+# FFXIV Crafting & Gathering Leveling Guide (Lisbeth & RB Setup)
 ________________________________________
 ## General Notes:
 1. Gearsets & Materials:
@@ -13,7 +13,7 @@ ________________________________________
 - 	Go through each class, create a gearset, and save it.
 - 	Once completed, the bot will stop, and you'll need to set up Lisbeth.
 ________________________________________
-Lisbeth Settings:
+## Lisbeth Settings:
 1.	Essential Settings:
 > 	Disable Armory Inventory: Enable this option.
 > 	Enable Equipment Optimization: Enable this option.
@@ -24,14 +24,14 @@ Lisbeth Settings:
 > 	Optional: Set a Home location (you can wait until you have access to Firmament).
 > 	Buy food for crafting and gathering, and assign it in the crafting and gathering tab. (You can buy cheap food for EXP boost.)
 ________________________________________
-In-Game Settings:
+## In-Game Settings:
 1.	Item Settings:
 > 	Untick "Store all newly obtained items in the Armory Chest."
 > 	This ensures you only need to clean up your inventory and not the armory, unless you run out of weapon space with items you receive from quests. It will also be needed for the armory setting enabled in Lisbeth.
 > o	Optional: Untick "Display confirmation prompt when selling items." It speeds up selling.
 ________________________________________
-Leveling Process: Using the Start.xml Profile with Orderbot
-Levels 1-21:
+## Leveling Process: Using the Start.xml Profile with Orderbot
+## Levels 1-21:
 1.	Gathering:
 > o	The bot will level MIN (Miner) to 21, then BTN (Botanist) to 21, completing quests at levels 1, 5, 10, and 15.
 2.	Crafting:
@@ -39,7 +39,7 @@ Levels 1-21:
 3.	Firmament Unlock:
 > o	Once both DoH & DoL classes reach level 21, the profile for unlocking the Firmament will load.
 ________________________________________
-Unlocking the Firmament:
+## Unlocking the Firmament:
 1.	Prerequisites:
 > o	You must have at least one max-level class, as unlocking the Firmament requires level 60 and the MSQ "Litany of Peace."
 2.	Steps:
@@ -49,7 +49,7 @@ Unlocking the Firmament:
 > o	Edit the Start Profile: Change craft21 "1" to craft21 "0".
 > o	Re-run Start.xml to begin crafting levels 21-51.
 ________________________________________
-Levels 21-51:
+## Levels 21-51:
 1.	Crafting to 51:
 > o	The bot will level all crafting jobs to 51.
 > o	If using Road to 80, the bot will craft 15 items, turn them in, and repeat. Otherwise, it crafts 30 items at a time.
@@ -57,13 +57,13 @@ Levels 21-51:
 2.	Gathering to 51:
 > o	The bot will level MIN & BTN to level 51, completing quests at levels 20, 25, 30, 35, 50, 45, and 50.
 ________________________________________
-Heavensward Aether Currents:
+## Heavensward Aether Currents:
 * •	If you haven’t already unlocked them, the Heavensward Aether Currents profile will auto-load.
 * •	Once complete, you’ll be prompted to equip level 51 gear for all classes.
 * •	Edit the Start Profile: Change craft51 "1" to craft51 "0".
 * •	Re-run Start.xml to begin crafting levels 51-63.
 ________________________________________
-Levels 51-63 Crafting and Gathering:
+## Levels 51-63 Crafting and Gathering:
 1.	Crafting to 63:
 > o	The bot will level all crafting jobs to 63.
 > o	If using Road to 80, the bot crafts 15 items, turns them in, and repeats. Otherwise, it crafts 30 items at a time.
@@ -79,7 +79,7 @@ Levels 51-63 Crafting and Gathering:
 > o	Edit the Start Profile: Change craft63 "1" to craft63 "0".
 > o	Re-run Start.xml to begin crafting levels 63-67 for non-Road to 80 players.
 ________________________________________
-Class Quest Items & Quests (63/67+):
+## Class Quest Items & Quests (63/67+):
 1.	Preparation:
 > o	Free up inventory space and gather the Master III crafting books.
 > o	Open the Class Quest Items Meld List and make sure you attach the correct Materia to the quest item as it’s required for the class quests. (You should also have a quest obtain during the Collectables and More profile to attach Materia in front of an NPC).
@@ -90,7 +90,7 @@ Class Quest Items & Quests (63/67+):
 3.	Profile Setup:
 > o	Edit Start Profile: Change craftClass "1" to craftClass "0".
 ________________________________________
-After Class Quests are Completed:
+## After Class Quests are Completed:
 1.	Collectables and More:
 > o	The bot will unlock Collectables and More features.
 2.	Craft Level 70 Gear:
@@ -101,7 +101,7 @@ After Class Quests are Completed:
 > o	The bot will do the 63/65/68/70 quests for gathering, completing them until you reach level 70.
 > o	After finishing, the profiles for crafting 70-80 will auto-load.
 ________________________________________
-Levels 70-80 Crafting and Gathering:
+## Levels 70-80 Crafting and Gathering:
 1.	Crafting to 80:
 > o	The bot will level all crafting jobs to 80.
 2.	Shadowbringer Aether Currents:
@@ -114,7 +114,7 @@ Levels 70-80 Crafting and Gathering:
 > o	Edit the Start Profile: Change craft80 "1" to craft80 "0".
 > o	Re-run Start.xml to begin gathering levels 80-90.
 ________________________________________
-Levels 80-90 Crafting and Gathering:
+## Levels 80-90 Crafting and Gathering:
 1.	Endwalker Aether Currents:
 > o	If you’ve already unlocked them, the bot will skip to the Expanding House of Splendors quest.
 > o	If not, it will load the Endwalker Aether Currents profile.
@@ -130,7 +130,7 @@ Levels 80-90 Crafting and Gathering:
 > o	Edit the Start Profile: Change craft90 "1" to craft90 "0".
 > o	Re-run Start.xml to begin gathering levels 90-100.
 ________________________________________
-Levels 90-100 Crafting and Gathering:
+## Levels 90-100 Crafting and Gathering:
 1.	Dawntrail Aether Currents:
 > o	If you’ve already unlocked them, the bot will skip to the Dawn of a New Deal quest.
 > o	If not, it will load the Dawntrail Aether Currents profile.
@@ -142,6 +142,6 @@ Levels 90-100 Crafting and Gathering:
 4.	Gathering to 100:
 > o	The bot will level MIN & BTN to 100.
 ________________________________________
-Final Steps:
+## Final Steps:
 * •	Congratulations! You now have all crafters at level 100, along with MIN & BTN at 100.
 * •	If you'd like to level Fishing, load the Fishing 1-100 profile, ensuring you clean your inventory before starting. (There is also a profile you can load into Lisbeth to grab fishing poles).
