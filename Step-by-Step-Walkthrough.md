@@ -10,24 +10,24 @@ ________________________________________
 Initial Setup:
 Learning Crafters & Gatherers:
 1.	Unlock DoH/DoL Classes:
-> o	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
-> o	Go through each class, create a gearset, and save it.
-> o	Once completed, the bot will stop, and you'll need to set up Lisbeth.
+> 	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
+> 	Go through each class, create a gearset, and save it.
+> 	Once completed, the bot will stop, and you'll need to set up Lisbeth.
 ________________________________________
 Lisbeth Settings:
 1.	Essential Settings:
-> o	Disable Armory Inventory: Enable this option.
-> o	Enable Equipment Optimization: Enable this option.
-> o	Extract Materia: Enable this option.
+> 	Disable Armory Inventory: Enable this option.
+> 	Enable Equipment Optimization: Enable this option.
+> 	Extract Materia: Enable this option.
 2.	Other Settings:
-> o	Set Appraiser, Summoning Bell, Exchange, Combat Job, and Combat Routine.
-> o	Hit the Auto button under Character > Gearsets.
-> o	Optional: Set a Home location (you can wait until you have access to Firmament).
-> o	Buy food for crafting and gathering, and assign it in the crafting and gathering tab. (You can buy cheap food for EXP boost.)
+> 	Set Appraiser, Summoning Bell, Exchange, Combat Job, and Combat Routine.
+> 	Hit the Auto button under Character > Gearsets.
+> 	Optional: Set a Home location (you can wait until you have access to Firmament).
+> 	Buy food for crafting and gathering, and assign it in the crafting and gathering tab. (You can buy cheap food for EXP boost.)
 ________________________________________
 In-Game Settings:
 1.	Item Settings:
-> o	Untick "Store all newly obtained items in the Armory Chest."
+> 	Untick "Store all newly obtained items in the Armory Chest."
 > 	This ensures you only need to clean up your inventory and not the armory, unless you run out of weapon space with items you receive from quests. It will also be needed for the armory setting enabled in Lisbeth.
 > o	Optional: Untick "Display confirmation prompt when selling items." It speeds up selling.
 ________________________________________
