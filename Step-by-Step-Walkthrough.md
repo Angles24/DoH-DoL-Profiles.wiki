@@ -3,9 +3,9 @@
 ________________________________________
 ## General Notes:
 1. Gearsets & Materials:
-> o	At levels 21/51/63/70/80/90, the bot may force a stop with a dialog. You will need to craft or buy gear to continue leveling. To do this, switch the botbase to Lisbeth and use the import button under Orders to load the correct file for your level. Once Lisbeth has finished crafting or gathering the necessary gear, make sure to redo your gearsets in-game and remove any unnecessary items from gathering or old gear. You may keep your gathering gear, except for weapons used for leveling fishing later.
+> 	At levels 21/51/63/70/80/90, the bot may force a stop with a dialog. You will need to craft or buy gear to continue leveling. To do this, switch the botbase to Lisbeth and use the import button under Orders to load the correct file for your level. Once Lisbeth has finished crafting or gathering the necessary gear, make sure to redo your gearsets in-game and remove any unnecessary items from gathering or old gear. You may keep your gathering gear, except for weapons used for leveling fishing later.
 2. Skybuilders' Scrip:
-> o	Whenever the bot pauses for gearset crafting, check your Skybuilders' Scrip. Make sure you spend them if needed, but keep an eye on caps, as hand-ins will stop once you reach the cap.
+> 	Whenever the bot pauses for gearset crafting, check your Skybuilders' Scrip. Make sure you spend them if needed, but keep an eye on caps, as hand-ins will stop once you reach the cap.
 ________________________________________
 Initial Setup:
 Learning Crafters & Gatherers:
