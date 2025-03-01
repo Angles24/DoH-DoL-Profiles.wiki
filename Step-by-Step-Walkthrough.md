@@ -10,9 +10,9 @@ ________________________________________
 Initial Setup:
 Learning Crafters & Gatherers:
 1.	Unlock DoH/DoL Classes:
-> 	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
-> 	Go through each class, create a gearset, and save it.
-> 	Once completed, the bot will stop, and you'll need to set up Lisbeth.
+- 	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
+- 	Go through each class, create a gearset, and save it.
+- 	Once completed, the bot will stop, and you'll need to set up Lisbeth.
 ________________________________________
 Lisbeth Settings:
 1.	Essential Settings:
