@@ -7,7 +7,8 @@ ________________________________________
 2. Skybuilders' Scrip:
 > 	Whenever the bot pauses for gearset crafting, check your Skybuilders' Scrip. Make sure you spend them if needed, but keep an eye on caps, as hand-ins will stop once you reach the cap.
 ________________________________________
-## Initial Setup, Learning Crafters & Gatherers:
+## Initial Setup:
+## Learning Crafters & Gatherers:
 ### 1.	Unlock DoH/DoL Classes:
 - 	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
 - 	Go through each class, create a gearset, and save it.
