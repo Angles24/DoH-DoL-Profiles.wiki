@@ -57,8 +57,7 @@ ________________________________________
 -	Total crafts for this range: 30 with Road to 80, 60 without.
 ### 2.	Gathering to 51:
 -	The bot will level MIN & BTN to level 51, completing quests at levels 20, 25, 30, 35, 50, 45, and 50.
-________________________________________
-## Heavensward Aether Currents:
+### 3.  Heavensward Aether Currents:
 -	If you haven’t already unlocked them, the Heavensward Aether Currents profile will auto-load.
 -	Once complete, you’ll be prompted to equip level 51 gear for all classes.
 -	Edit the Start Profile: Change craft51 "1" to craft51 "0".
