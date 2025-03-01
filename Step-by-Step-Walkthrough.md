@@ -10,53 +10,53 @@ ________________________________________
 Initial Setup:
 Learning Crafters & Gatherers:
 1.	Unlock DoH/DoL Classes:
-o	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
-o	Go through each class, create a gearset, and save it.
-o	Once completed, the bot will stop, and you'll need to set up Lisbeth.
+> o	Load the Start.xml or UnlockDoHDoLClasses.xml to unlock all crafting and gathering classes.
+> o	Go through each class, create a gearset, and save it.
+> o	Once completed, the bot will stop, and you'll need to set up Lisbeth.
 ________________________________________
 Lisbeth Settings:
 1.	Essential Settings:
-o	Disable Armory Inventory: Enable this option.
-o	Enable Equipment Optimization: Enable this option.
-o	Extract Materia: Enable this option.
+> o	Disable Armory Inventory: Enable this option.
+> o	Enable Equipment Optimization: Enable this option.
+> o	Extract Materia: Enable this option.
 2.	Other Settings:
-o	Set Appraiser, Summoning Bell, Exchange, Combat Job, and Combat Routine.
-o	Hit the Auto button under Character > Gearsets.
-o	Optional: Set a Home location (you can wait until you have access to Firmament).
-o	Buy food for crafting and gathering, and assign it in the crafting and gathering tab. (You can buy cheap food for EXP boost.)
+> o	Set Appraiser, Summoning Bell, Exchange, Combat Job, and Combat Routine.
+> o	Hit the Auto button under Character > Gearsets.
+> o	Optional: Set a Home location (you can wait until you have access to Firmament).
+> o	Buy food for crafting and gathering, and assign it in the crafting and gathering tab. (You can buy cheap food for EXP boost.)
 ________________________________________
 In-Game Settings:
 1.	Item Settings:
-o	Untick "Store all newly obtained items in the Armory Chest."
+> o	Untick "Store all newly obtained items in the Armory Chest."
 	This ensures you only need to clean up your inventory and not the armory, unless you run out of weapon space with items you receive from quests. It will also be needed for the armory setting enabled in Lisbeth.
-o	Optional: Untick "Display confirmation prompt when selling items." It speeds up selling.
+> o	Optional: Untick "Display confirmation prompt when selling items." It speeds up selling.
 ________________________________________
 Leveling Process: Using the Start.xml Profile with Orderbot
 Levels 1-21:
 1.	Gathering:
-o	The bot will level MIN (Miner) to 21, then BTN (Botanist) to 21, completing quests at levels 1, 5, 10, and 15.
+> o	The bot will level MIN (Miner) to 21, then BTN (Botanist) to 21, completing quests at levels 1, 5, 10, and 15.
 2.	Crafting:
-o	The crafting profile will load and follow a similar progression, leveling each crafting class to 21 and completing related quests.
+> o	The crafting profile will load and follow a similar progression, leveling each crafting class to 21 and completing related quests.
 3.	Firmament Unlock:
-o	Once both DoH & DoL classes reach level 21, the profile for unlocking the Firmament will load.
+> o	Once both DoH & DoL classes reach level 21, the profile for unlocking the Firmament will load.
 ________________________________________
 Unlocking the Firmament:
 1.	Prerequisites:
-o	You must have at least one max-level class, as unlocking the Firmament requires level 60 and the MSQ "Litany of Peace."
+> o	You must have at least one max-level class, as unlocking the Firmament requires level 60 and the MSQ "Litany of Peace."
 2.	Steps:
-o	The bot will automatically switch to a Combat Job to complete the quest, then switch back to DoH (for crafting Ishgard collectables) and DoL (to access the Diadem).
+> o	The bot will automatically switch to a Combat Job to complete the quest, then switch back to DoH (for crafting Ishgard collectables) and DoL (to access the Diadem).
 3.	After Unlocking Firmament:
-o	Once complete, you’ll be prompted to equip level 21 gear for all classes.
-o	Edit the Start Profile: Change craft21 "1" to craft21 "0".
-o	Re-run Start.xml to begin crafting levels 21-51.
+> o	Once complete, you’ll be prompted to equip level 21 gear for all classes.
+> o	Edit the Start Profile: Change craft21 "1" to craft21 "0".
+> o	Re-run Start.xml to begin crafting levels 21-51.
 ________________________________________
 Levels 21-51:
 1.	Crafting to 51:
-o	The bot will level all crafting jobs to 51.
-o	If using Road to 80, the bot will craft 15 items, turn them in, and repeat. Otherwise, it crafts 30 items at a time.
-o	Total crafts for this range: 30 with Road to 80, 60 without.
+> o	The bot will level all crafting jobs to 51.
+> o	If using Road to 80, the bot will craft 15 items, turn them in, and repeat. Otherwise, it crafts 30 items at a time.
+> o	Total crafts for this range: 30 with Road to 80, 60 without.
 2.	Gathering to 51:
-o	The bot will level MIN & BTN to level 51, completing quests at levels 20, 25, 30, 35, 50, 45, and 50.
+> o	The bot will level MIN & BTN to level 51, completing quests at levels 20, 25, 30, 35, 50, 45, and 50.
 ________________________________________
 Heavensward Aether Currents:
 •	If you haven’t already unlocked them, the Heavensward Aether Currents profile will auto-load.
